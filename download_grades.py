@@ -115,6 +115,11 @@ class SchoolPortalDownloader:
 
     def navigate_to_grades(self):
         """Navigate to the grades section"""
+        # Skip navigation if neither grades_url nor grades_link is configured
+        if not self.config.get('grades_url') and not self.config.get('selectors', {}).get('grades_link'):
+            print("Already on grades page (no navigation needed)")
+            return True
+
         print("Navigating to grades page...")
 
         try:
