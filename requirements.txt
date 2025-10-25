@@ -1,0 +1,5 @@
+# Selenium for browser automation
+selenium>=4.15.0
+
+# Python environment variable management
+python-dotenv>=1.0.0

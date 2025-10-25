@@ -1,0 +1,30 @@
+{
+  "portal_url": "https://your-school-portal.edu/login",
+  "grades_url": "https://your-school-portal.edu/grades",
+  "download_directory": "./downloads",
+  "headless": false,
+  "selectors": {
+    "username": "#username",
+    "password": "#password",
+    "login_button": "button[type='submit']",
+    "login_success_indicator": ".dashboard",
+    "grades_link": "a[href*='grades']",
+    "grades_container": ".grades-table",
+    "download_button": "button.download-grades"
+  },
+  "_comments": {
+    "portal_url": "The main login page URL of your school portal",
+    "grades_url": "Direct URL to grades page (optional if grades_link is provided)",
+    "download_directory": "Where to save downloaded grade reports",
+    "headless": "Set to true to run browser in background (no visible window)",
+    "selectors": {
+      "username": "CSS selector for username input field",
+      "password": "CSS selector for password input field",
+      "login_button": "CSS selector for the login/submit button",
+      "login_success_indicator": "Element that appears after successful login",
+      "grades_link": "Link to click to navigate to grades (if grades_url not used)",
+      "grades_container": "Container element with grade information to extract as text",
+      "download_button": "Button to click to download grades as file"
+    }
+  }
+}
